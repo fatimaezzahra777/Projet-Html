@@ -1,0 +1,11 @@
+.navbar{
+  background-color: transparent;
+}
+.contact{
+  background-image: url(../images/R.jpg);
+  padding: 25%;
+}
+.header{
+  padding-left: 100px;
+  text-align: center;
+}
