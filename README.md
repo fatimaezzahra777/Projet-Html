@@ -1,20 +1,31 @@
-Projet Festival
-un site web statique réalise en html5 et css3 pour présenter un festival mesical.
+#  Projet Festival
 
-Les pages :
--Home -> index.html
--About -> about.html
--Artists -> artists.html
--Pricing -> pricing.html
--Schedule ->schedule.html
--Contact -> contact.html
--BuyTicket -> BuyTicket.html
+Un site web statique réalisé en *HTML5* et *CSS3* pour présenter un *festival musical*.
 
-Les Technologies :
-HTML5 -> Structure des pages
-CSS3 -> Stylés si utilisé
+---
 
-Structure de projet :
+##  Les pages
+
+-  *Home* → index.html  
+-  *About* → about.html  
+-  *Artists* → artists.html  
+-  *Pricing* → pricing.html  
+-  *Schedules* → schedule.html  
+-  *Contact* → contact.html  
+-  *Buy Ticket* → buyticket.html
+
+---
+
+##  Technologies utilisées
+
+- *HTML5* — Structure des pages  
+- *CSS3* — Mise en forme et styles  
+
+
+---
+
+##  Structure du projet
+
 Projet-Html/
 │
 ├── index.html
