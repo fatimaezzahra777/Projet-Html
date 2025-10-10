@@ -27,9 +27,9 @@ Un site web statique réalisé en *HTML5* et *CSS3* pour présenter un *festival
 ##  Structure du projet
 
 Projet-Html/
-│
-├── index.html
-├── about.html
+ - │
+ - ├── index.html
+ - ├── about.html
 ├── artists.html
 ├── pricing.html
 ├── schedules.html
