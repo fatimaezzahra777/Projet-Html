@@ -1,0 +1,36 @@
+.navbar{
+  background-color: transparent;
+}
+.sec{
+  background-image: url(../images/R.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 25%;
+  padding-left: 100px;
+  padding-bottom: 20%;
+  padding-top: 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact {
+  
+  padding: 30px;  
+}
+.header{
+  padding-left: 10px;
+  text-align: center;
+  color: black;
+}
+
+.contact label{
+  display: block;
+}
+.button{
+  color: rgb(250, 246, 246);
+  background-color: black;
+  padding: auto;
+  margin: 10px;
+}

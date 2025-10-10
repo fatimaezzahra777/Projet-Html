@@ -2,7 +2,7 @@
   background-color: transparent;
 }
 .sec{
-  background-image: url(../images/R.jpg);
+  background-image: url(../images/contact.jpg);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -30,7 +30,23 @@
 }
 .button{
   color: rgb(250, 246, 246);
-  background-color: black;
-  padding: auto;
-  margin: 10px;
+  background-color: #064232;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-top: 10px;
+  
+
+
+}
+
+label{
+    color: #070707;
+}
+
+.sec .contact .dd{
+    padding-left: 200px;
+}
+
+.navbar{
+  background-color: #568F87;
 }

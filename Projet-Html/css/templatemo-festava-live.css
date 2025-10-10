@@ -11,16 +11,16 @@ https://templatemo.com/tm-583-festava-live
   CUSTOM PROPERTIES ( VARIABLES )             
 -----------------------------------------*/
 :root {
-  --white-color:                  #ffffff;
-  --primary-color:                #F8CB2E;
-  --secondary-color:              #EE5007;
-  --section-bg-color:             #f0f8ff;
-  --custom-btn-bg-color:          #EE5007;
-  --custom-btn-bg-hover-color:    #c01f27;
-  --dark-color:                   #000000;
-  --p-color:                      #717275;
+  --white-color:                  white;
+  --primary-color:                #064232;
+  --secondary-color:              #064232;
+  --section-bg-color:             white;
+  --custom-btn-bg-color:          #568F87;
+  --custom-btn-bg-hover-color:    pink;
+  --dark-color:                   #568F87;
+  --p-color:                      #568F87;
   --border-color:                 #7fffd4;
-  --link-hover-color:             #B22727;
+  --link-hover-color:             #064232;
 
   --body-font-family:             'Outfit', sans-serif;
 
@@ -280,6 +280,12 @@ strong {
   color: var(--primary-color);
 }
 
+.nav-item .nav-link:hover{
+  color: #064232;
+}
+
+
+
 
 /*---------------------------------------
   CUSTOM ICON COLOR               
@@ -398,9 +404,9 @@ strong {
   padding-bottom: 15px;
 }
 
-.navbar-nav .nav-link.active, 
+.navbar-nav .nav-item .nav-link.active, 
 .navbar-nav .nav-link:hover {
-  color: var(--secondary-color);
+  color: var(--);
 }
 
 .navbar-toggler {
@@ -508,8 +514,8 @@ strong {
   ABOUT              
 -----------------------------------------*/
 .about-section {
-  background-image: url('../images/edward-unsplash-blur.jpg');
-  background-color: #704010;
+  background-image: url('../images/back-3.jpg');
+  background-color: #954994;
   background-repeat: no-repeat;
   background-size: cover;
   position: relative;
@@ -525,7 +531,7 @@ strong {
 }
 
 .about-text-icon {
-  background: var(--primary-color);
+  background: violet;
   border-radius: 100%;
   font-size: var(--h3-font-size);
   width: 70px;
@@ -534,12 +540,16 @@ strong {
   text-align: center;
 }
 
+.happy{
+  color: white;
+}
+
 .about-text-info {
   backdrop-filter: blur(5px) saturate(180%);
   -webkit-backdrop-filter: blur(5px) saturate(180%);
-  background-color: rgba(255, 255, 255, 0.75);
+  background-color: transparent;
   border-radius: var(--border-radius-medium);
-  border: 1px solid rgba(209, 213, 219, 0.3);
+  border: 1px solid rgba(240, 241, 243, 0.3);
   position: absolute;
   bottom: 0;
   right: 0;
