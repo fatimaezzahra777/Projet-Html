@@ -30,35 +30,35 @@ Projet-Html/
  - │
  - ├── index.html
  - ├── about.html
-├── artists.html
-├── pricing.html
-├── schedules.html
-├── contact.html
-│
-├── css/
-│   └── bootstrap.min.css
-|   |── bootstrap-icons.css
-|   |── BuyTicket.css
-|   |── contact.css
-|   |── templatemo-festava-live.css
-│
-|── font/
-│   └── bootstrap-icons.woff
-|   |── bootstrap-icons.woff2
-|
-├── video/
-│   └── pexels-2022395.mp4
-│
-├── js/
-│   └── bootstrap.min.js
-|   |── click-scroll.js
-|   |── custom.js
-|   |── jquery.min.js
-|   |── jquery.sticky.js
-|
-└── README.md
+ - ├── artists.html
+ - ├── pricing.html
+ - ├── schedules.html
+ - ├── contact.html
+ - │
+ - ├── css/
+ - │   └── bootstrap.min.css
+ - |   |── bootstrap-icons.css
+ - |   |── BuyTicket.css
+ - |   |── contact.css
+ - |   |── templatemo-festava-live.css
+ - │
+ - |── font/
+ - │   └── bootstrap-icons.woff
+ - |   |── bootstrap-icons.woff2
+ - |
+ - ├── video/
+ - │   └── pexels-2022395.mp4
+ - │
+ - ├── js/
+ - │   └── bootstrap.min.js
+ - |   |── click-scroll.js
+ - |   |── custom.js
+ - |   |── jquery.min.js
+ - |   |── jquery.sticky.js
+ - |
+ - └── README.md
 
-Nom : FatimaEzzahra Belissaoui
-Année : 2025
+ -  *Nom* : FatimaEzzahra Belissaoui
+ - *Année* : 2025
 
 
